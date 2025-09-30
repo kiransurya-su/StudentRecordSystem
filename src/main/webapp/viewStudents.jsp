@@ -22,11 +22,9 @@
         </thead>
         <tbody>
         <%
-            // JDBC Connection
-            String url = "jdbc:mysql://localhost:3306/student_db"; // change DB name
-            String user = "root";  // your MySQL username
-            String pass = "admin"; // your MySQL password
-
+            String url = "jdbc:mysql://localhost:3306/student_db";
+            String user = "root";
+            String pass = "admin";
             try {
                 Class.forName("com.mysql.cj.jdbc.Driver");
                 Connection con = DriverManager.getConnection(url, user, pass);
